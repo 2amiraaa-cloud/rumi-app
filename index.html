@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#D4A96A" />
+    <meta name="description" content="Rumi — your personal healing companion" />
+
+    <!-- PWA / iOS -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Rumi" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/icon-192.png" />
+
+    <!-- Android -->
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <title>Rumi</title>
+
+    <style>
+      * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+      html, body, #root { height: 100%; margin: 0; padding: 0; }
+      body {
+        background: #0b0906;
+        overscroll-behavior: none;
+        -webkit-font-smoothing: antialiased;
+      }
+      /* Safe area padding for iPhone notch */
+      #root {
+        padding-top: env(safe-area-inset-top);
+        padding-bottom: env(safe-area-inset-bottom);
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>Rumi requires JavaScript to run.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
